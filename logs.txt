@@ -1,0 +1,6 @@
+yassine encrypted file - 2026-04-18 16:24:57.316882
+yassine decrypted file - 2026-04-18 16:24:57.325273
+2026-04-18 16:30:29,538 - INFO - User yassine: encrypted file - File: files/test.txt
+2026-04-18 16:30:29,563 - INFO - User yassine: decrypted file - File: encrypted/test.txt.enc
+2026-04-18 16:35:06,598 - INFO - User yassine: encrypted file - File: files/test.txt
+2026-04-18 16:35:06,623 - INFO - User yassine: decrypted file - File: encrypted/test.txt.enc
